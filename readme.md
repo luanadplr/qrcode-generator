@@ -25,3 +25,7 @@ Kit de utilidades para um usuário, o projeto é escalável para adições de no
 - Chark
 - Prompt
 - QR Code Terminal
+
+## 💡 Insights
+
+Melhorar o funcionamento do projeto colocando escolhas de tipos para o PASSWORD pelo prompt. Ex.: Se o usuário quer letras maiúsculas ou minúsculas, caracteres especiais e etc.
