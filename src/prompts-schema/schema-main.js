@@ -1,6 +1,6 @@
 import chalk from "chalk";
 
-export const mainPrompt = [
+export const schemaMAIN = [
   {
     name: "select",
     description: chalk.magenta.bold(

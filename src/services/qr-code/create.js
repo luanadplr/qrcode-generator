@@ -1,8 +1,8 @@
 import prompt from "prompt";
-import { qrCodePrompt } from "../../prompts/prompt-qrcode.js";
+import { schemaQRCODE } from "../../prompts-schema/schema-qrcode.js";
 import handleQRCODE from "./handle.js";
 
 export default async function createQRCODE() {
-  prompt.get(qrCodePrompt, handleQRCODE);
+  prompt.get(schemaQRCODE, handleQRCODE);
   prompt.start();
 }

@@ -1,6 +1,6 @@
 import chalk from "chalk";
 
-export const qrCodePrompt = [
+export const schemaQRCODE = [
   {
     name: "link",
     description: chalk.magenta("Digite o link para gerar o QRCODE"),
