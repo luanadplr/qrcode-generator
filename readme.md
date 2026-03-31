@@ -2,7 +2,15 @@
 
 ## 💻 Sobre o projeto
 
-Kit de utilidades para um usuário, o projeto é escalável para adições de novas features.
+Gerador de QR Code e Senhas para um usuário pelo terminal; o projeto é escalável para adições de novas features.
+
+## 📲 Rodar o projeto
+
+```
+# git clone link-do-projeto
+# npm install
+# npm run start-dev
+```
 
 ## 📚 Habilidades
 
